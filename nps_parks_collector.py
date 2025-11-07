@@ -17,10 +17,10 @@ from typing import List, Dict
 # ============================================================================
 
 # PASTE YOUR NPS API KEY HERE (get one at https://www.nps.gov/subjects/developer/get-started.htm)
-API_KEY = "YOUR_API_KEY_HERE"
+API_KEY = "RU5W4P4pIdUk8l2f5nbK6NlzhSOQTEkLjqYn5g1a"
 
 # PASTE YOUR GOOGLE SHEET URL HERE (the full URL of your Google Sheet)
-SHEET_URL = "YOUR_GOOGLE_SHEET_URL_HERE"
+SHEET_URL = "https://docs.google.com/spreadsheets/d/1JrFYN60Ac3T08d3ReKn6W24q1Ooa-2-52dyNR7K7OBA/edit?usp=sharing"
 
 # ============================================================================
 # END CONFIGURATION
